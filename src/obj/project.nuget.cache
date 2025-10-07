@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "OX7YhiMcvVU=",
+  "success": false,
+  "projectFilePath": "/Users/sergey.konakov/Projects/tmp/dac/am.kon.packages.dac.mysql/src/am.kon.packages.dac.mysql.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Failed to retrieve information about 'MySql.Data' from remote source 'http://13.215.101.238:8081/repository/nuget-hosted/FindPackagesById()?id='MySql.Data'&semVerLevel=2.0.0'.",
+      "libraryId": "MySql.Data"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {}
+  },
+  "libraries": {},
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "MySql.Data >= 9.1.0",
+      "am.kon.packages.dac.common >= 0.1.0.3",
+      "am.kon.packages.dac.primitives >= 0.1.0.5"
+    ]
+  },
+  "packageFolders": {
+    "/Users/sergey.konakov/.nuget/packages/": {},
+    "/usr/local/share/dotnet/sdk/NuGetFallbackFolder": {}
+  },
+  "project": {
+    "version": "0.1.0",
+    "restore": {
+      "projectUniqueName": "/Users/sergey.konakov/Projects/tmp/dac/am.kon.packages.dac.mysql/src/am.kon.packages.dac.mysql.csproj",
+      "projectName": "am.kon.packages.dac.mysql",
+      "projectPath": "/Users/sergey.konakov/Projects/tmp/dac/am.kon.packages.dac.mysql/src/am.kon.packages.dac.mysql.csproj",
+      "packagesPath": "/Users/sergey.konakov/.nuget/packages/",
+      "outputPath": "/Users/sergey.konakov/Projects/tmp/dac/am.kon.packages.dac.mysql/src/obj/",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "/usr/local/share/dotnet/sdk/NuGetFallbackFolder"
+      ],
+      "configFilePaths": [
+        "/Users/sergey.konakov/.nuget/NuGet/NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "http://13.215.101.238:8081/repository/nuget-hosted/": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {}
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      }
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "dependencies": {
+          "MySql.Data": {
+            "target": "Package",
+            "version": "[9.1.0, )"
+          },
+          "am.kon.packages.dac.common": {
+            "target": "Package",
+            "version": "[0.1.0.3, )"
+          },
+          "am.kon.packages.dac.primitives": {
+            "target": "Package",
+            "version": "[0.1.0.5, )"
+          }
+        },
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.405/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  },
+  "logs": [
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Failed to retrieve information about 'MySql.Data' from remote source 'http://13.215.101.238:8081/repository/nuget-hosted/FindPackagesById()?id='MySql.Data'&semVerLevel=2.0.0'.",
+      "libraryId": "MySql.Data"
+    }
+  ]
+}
